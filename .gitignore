@@ -1,0 +1,27 @@
+# Database files (contain match data, regenerated automatically)
+*.db
+src/scores.db
+src/assets/scores.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Audio files larger than needed (optional - remove these lines if you want them in the repo)
+# src/assets/arcade_bg.mp3
+
+# Temporary fix scripts
+/tmp/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Development test files
+better_test.py
+map_test.py
+test_buttons.py
+src/test_leds.py
+src/test_lights.py
+src/crazy_leds.py
+src/game.py
